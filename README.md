@@ -12,9 +12,11 @@ The plugin runs locally. It uses PyQGIS, Qt through `qgis.PyQt`, NumPy, SciPy (c
 
 Compare five road-based sampling plans in QGIS, inspect their coverage curves and view the planned stations on the map.
 
-[![Planned sampling stations in Roraima, Brazil, displayed in QGIS](docs/media/irregular-grid-planner.jpg)](docs/media/irregular-grid-planner.mp4)
+[![Planned sampling stations in Roraima, Brazil, displayed in QGIS](docs/media/irregular-grid-planner.jpg)][demo-video]
 
-[Watch the demonstration (57 seconds, no audio)](docs/media/irregular-grid-planner.mp4)
+[Watch the demonstration (57 seconds, no audio)][demo-video]
+
+[demo-video]: https://cdn.jsdelivr.net/gh/ivanpereiramarques/irregular-grid-planner@f78d649/docs/media/irregular-grid-planner.mp4
 
 ## Install and run locally
 
