@@ -8,6 +8,14 @@ Originally developed for ground gravity surveys, Irregular Grid Planner also sup
 
 The plugin runs locally. It uses PyQGIS, Qt through `qgis.PyQt`, NumPy, SciPy (cKDTree), GDAL/OGR with PROJ, and QGIS native Processing for boundary-based road selection.
 
+## Demonstration
+
+Compare five road-based sampling plans in QGIS, inspect their coverage curves and view the planned stations on the map.
+
+[![Planned sampling stations in Roraima, Brazil, displayed in QGIS](docs/media/irregular-grid-planner.jpg)](docs/media/irregular-grid-planner.mp4)
+
+[Watch the demonstration (57 seconds, no audio)](docs/media/irregular-grid-planner.mp4)
+
 ## Install and run locally
 
 Irregular Grid Planner has been submitted to the official QGIS Plugin Repository and is awaiting approval (Plugin ID 7422). In the meantime, download the installable ZIP from the [latest GitHub release](https://github.com/ivanpereiramarques/irregular-grid-planner/releases/latest).
