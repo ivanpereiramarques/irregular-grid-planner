@@ -1,5 +1,7 @@
 # Irregular Grid Planner 0.2.2
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25071984.svg)](https://doi.org/10.5281/zenodo.25071984)
+
 Spatial sampling network optimization along roads and linear features for gravity surveys, geochemical sampling and environmental monitoring.
 
 Originally developed for ground gravity surveys, Irregular Grid Planner also supports geological fieldwork and soil sampling where stations must lie along roads, tracks or other linear features. Its five planning methods account for existing stations, minimum spacing and study area boundaries. Comparative statistics and coverage curves show how sampling density and spatial coverage change with the number of stations.
@@ -7,6 +9,8 @@ Originally developed for ground gravity surveys, Irregular Grid Planner also sup
 The plugin runs locally. It uses PyQGIS, Qt through `qgis.PyQt`, NumPy, SciPy (cKDTree), GDAL/OGR with PROJ, and QGIS native Processing for boundary-based road selection.
 
 ## Install and run locally
+
+Irregular Grid Planner has been submitted to the official QGIS Plugin Repository and is awaiting approval (Plugin ID 7422). In the meantime, download the installable ZIP from the [latest GitHub release](https://github.com/ivanpereiramarques/irregular-grid-planner/releases/latest).
 
 From a source checkout, run `python scripts/package.py` to build the ZIP in `dist/`.
 
@@ -52,6 +56,10 @@ The horizontal axis counts new stations in export order, starting with previous 
 Each method writes planned stations (GeoPackage by default, or Shapefile), `report.txt`, `coverage_curve.csv` and an offline `coverage_curves.html`. The planned layer includes `id`, `gain_km3`, `old_km` and `new_km`. Undefined nearest-neighbour distances are NULL. Curves start with previous stations at row zero and follow exported station order.
 
 Optional layers include combined stations, candidate diagnostics, before/after distance GeoTIFFs in km, uncovered polygons and the reference area. Combined output includes previous stations within the greater of the target and previous-station exclusion distances from the area. A distance raster requires at least one station for the corresponding stage. Comparison adds method subdirectories, a combined chart, a summary report and `comparison.csv`. Initially only the sequential group is visible. Within a visible group the planned stations and optional after-distance map are shown.
+
+## Citing version 0.2.2
+
+Marques, I. P. (2026). *Irregular Grid Planner* (Version 0.2.2) [Computer software]. Zenodo. [https://doi.org/10.5281/zenodo.25071985](https://doi.org/10.5281/zenodo.25071985)
 
 ## Authorship and license
 
