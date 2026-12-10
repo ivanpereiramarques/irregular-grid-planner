@@ -1,8 +1,10 @@
 # Irregular Grid Planner 0.2.2
 
-Irregular sampling network planning for QGIS.
+Spatial sampling network optimization along roads and linear features for gravity surveys, geochemical sampling and environmental monitoring.
 
-Plan sampling stations along a road network, account for existing surveys and compare the coverage of alternative layouts. The plugin runs locally. It uses PyQGIS, Qt through `qgis.PyQt`, NumPy, SciPy (cKDTree), GDAL/OGR with PROJ, and QGIS native Processing for boundary-based road selection.
+Originally developed for ground gravity surveys, Irregular Grid Planner also supports geological fieldwork and soil sampling where stations must lie along roads, tracks or other linear features. Its five planning methods account for existing stations, minimum spacing and study area boundaries. Comparative statistics and coverage curves show how sampling density and spatial coverage change with the number of stations.
+
+The plugin runs locally. It uses PyQGIS, Qt through `qgis.PyQt`, NumPy, SciPy (cKDTree), GDAL/OGR with PROJ, and QGIS native Processing for boundary-based road selection.
 
 ## Install and run locally
 

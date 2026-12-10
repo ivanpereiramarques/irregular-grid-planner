@@ -3,8 +3,8 @@ name=Irregular Grid Planner
 qgisMinimumVersion=3.44
 qgisMaximumVersion=4.99
 supportsQt6=True
-description=Irregular sampling network planning for QGIS.
-description[pt_BR]=Planejamento de redes de amostragem irregular para QGIS.
+description=Spatial sampling network optimization along roads and linear features for gravity surveys, geochemical sampling and environmental monitoring.
+description[pt_BR]=Otimização de redes de amostragem espacial ao longo de estradas e feições lineares para levantamentos gravimétricos, amostragem geoquímica e monitoramento ambiental.
 version=0.2.2
 author=Ivan Pereira Marques
 license=GPL-3.0-only
@@ -12,14 +12,34 @@ email=ivanpereiramarques@gmail.com
 homepage=https://github.com/ivanpereiramarques/irregular-grid-planner#readme
 repository=https://github.com/ivanpereiramarques/irregular-grid-planner
 tracker=https://github.com/ivanpereiramarques/irregular-grid-planner/issues
-about=Plan road-constrained stations, account for previous surveys and compare sequential, optimized sequential, coverage, regular grid and logistics methods. Requires NumPy, SciPy and GDAL/OGR in the QGIS Python environment. Independent development by Ivan Pereira Marques (ORCID 0000-0001-7817-3831).
-about[pt_BR]=Planeje estações ao longo das vias considerando levantamentos anteriores e compare os métodos sequencial, sequencial otimizado, cobertura, aproximação de grade e prioridade logística. Requer NumPy, SciPy e GDAL/OGR no ambiente Python do QGIS. Desenvolvimento independente de Ivan Pereira Marques (ORCID 0000-0001-7817-3831).
+about=Irregular Grid Planner is a spatial sampling design and optimization tool developed for surveys constrained by roads, tracks and other linear features. Originally conceived for ground gravity surveys, it can also be applied to geochemical sampling, geological fieldwork, soil sampling and environmental monitoring.
+
+    The plugin provides five planning methods: Sequential, Optimized Sequential, Maximum Coverage, Regular Grid and Logistics Priority. It incorporates existing survey stations, configurable minimum spacing, study area boundaries and optional station count optimization.
+
+    Comparative statistics and coverage curves help users evaluate trade-offs between sampling density, spatial coverage and the number of stations, supporting more efficient field survey planning.
+
+    Outputs include GeoPackage layers, CSV statistics and HTML reports. Available in English and Brazilian Portuguese.
+
+    Requires NumPy, SciPy and GDAL/OGR in the QGIS Python environment.
+
+    Independent development by Ivan Pereira Marques (ORCID: 0000-0001-7817-3831).
+about[pt_BR]=O Irregular Grid Planner é uma ferramenta de planejamento e otimização da amostragem espacial para levantamentos restritos a estradas, trilhas e outras feições lineares. Concebido originalmente para levantamentos gravimétricos terrestres, também pode ser usado em amostragem geoquímica, trabalhos de campo em geologia, amostragem de solos e monitoramento ambiental.
+
+    O plugin oferece cinco métodos de planejamento: sequencial, sequencial otimizado, cobertura máxima, grade regular e prioridade logística. O planejamento considera estações de levantamentos anteriores, espaçamentos mínimos configuráveis e limites da área de estudo, com a opção de otimizar o número de estações.
+
+    As estatísticas comparativas e as curvas de cobertura ajudam a avaliar a relação entre densidade de amostragem, cobertura espacial e número de estações, permitindo planejar os levantamentos de campo com mais eficiência.
+
+    Os resultados incluem camadas GeoPackage, estatísticas em CSV e relatórios em HTML. Disponível em inglês e português brasileiro.
+
+    Requer NumPy, SciPy e GDAL/OGR no ambiente Python do QGIS.
+
+    Desenvolvimento independente de Ivan Pereira Marques (ORCID: 0000-0001-7817-3831).
 category=Vector
 icon=icon.svg
 experimental=True
 deprecated=False
 hasProcessingProvider=False
-tags=gravity,geophysics,planning,sampling,roads,coverage
+tags=environmental monitoring,mineral exploration,spatial optimization,survey planning,fieldwork,geochemistry,geology,geophysics,gravimetry,gravity,sampling
 
 changelog=0.2.2: Maximum Coverage is the default. Optional station count optimization uses a coverage-curve cutoff or sequential removal.
     0.2.1: Logistics Priority, optional coverage-preserving station reduction, and bilingual method and curve guides.
