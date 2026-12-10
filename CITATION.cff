@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use Irregular Grid Planner in your research, please cite this software."
+title: "Irregular Grid Planner"
+type: software
+version: "0.2.2"
+authors:
+  - family-names: "Marques"
+    given-names: "Ivan Pereira"
+    email: "ivanpereiramarques@gmail.com"
+    orcid: "https://orcid.org/0000-0001-7817-3831"
+abstract: "Irregular sampling network planning for QGIS. Independently developed software for planning road-constrained stations and comparing spatial coverage."
+license: GPL-3.0-only

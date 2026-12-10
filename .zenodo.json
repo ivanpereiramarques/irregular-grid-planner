@@ -1,0 +1,11 @@
+{
+  "title": "Irregular Grid Planner",
+  "version": "0.2.2",
+  "upload_type": "software",
+  "description": "Irregular sampling network planning for QGIS. Independently developed software for planning road-constrained stations and comparing spatial coverage.",
+  "creators": [
+    {"name": "Marques, Ivan Pereira", "orcid": "0000-0001-7817-3831"}
+  ],
+  "license": "GPL-3.0-only",
+  "keywords": ["QGIS", "sampling design", "road network", "spatial coverage"]
+}
