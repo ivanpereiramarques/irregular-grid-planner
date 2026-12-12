@@ -3,6 +3,8 @@ message: "If you use Irregular Grid Planner in your research, please cite this s
 title: "Irregular Grid Planner"
 type: software
 version: "0.2.3"
+doi: "10.5281/zenodo.25109579"
+date-released: "2026-12-12"
 authors:
   - family-names: "Marques"
     given-names: "Ivan Pereira"

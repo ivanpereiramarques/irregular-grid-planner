@@ -69,7 +69,7 @@ Optional layers include combined stations, candidate diagnostics, before/after d
 
 ## Citation
 
-Marques, I. P. (2026). *Irregular Grid Planner* (Version 0.2.3) [Computer software]. Zenodo.
+Marques, I. P. (2026). *Irregular Grid Planner* (Version 0.2.3) [Computer software]. Zenodo. [https://doi.org/10.5281/zenodo.25109579](https://doi.org/10.5281/zenodo.25109579)
 
 The [project DOI](https://doi.org/10.5281/zenodo.25071984) covers all versions. For reproducible research, cite the specific version you used. The [0.2.2 archive](https://doi.org/10.5281/zenodo.25071985) remains available.
 
