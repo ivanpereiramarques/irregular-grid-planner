@@ -5,7 +5,7 @@ qgisMaximumVersion=4.99
 supportsQt6=True
 description=Spatial sampling network optimization along roads and linear features for gravity surveys, geochemical sampling and environmental monitoring.
 description[pt_BR]=Otimização de redes de amostragem espacial ao longo de estradas e feições lineares para levantamentos gravimétricos, amostragem geoquímica e monitoramento ambiental.
-version=0.2.2
+version=0.2.3
 author=Ivan Pereira Marques
 license=GPL-3.0-only
 email=ivanpereiramarques@gmail.com
@@ -36,12 +36,13 @@ about[pt_BR]=O Irregular Grid Planner é uma ferramenta de planejamento e otimiz
     Desenvolvimento independente de Ivan Pereira Marques (ORCID: 0000-0001-7817-3831).
 category=Vector
 icon=icon.svg
-experimental=True
+experimental=False
 deprecated=False
 hasProcessingProvider=False
 tags=environmental monitoring,mineral exploration,spatial optimization,survey planning,fieldwork,geochemistry,geology,geophysics,gravimetry,gravity,sampling
 
-changelog=0.2.2: Maximum Coverage is the default. Optional station count optimization uses a coverage-curve cutoff or sequential removal.
+changelog=0.2.3: Mark the plugin as stable. Planning methods and defaults are unchanged.
+    0.2.2: Maximum Coverage is the default. Optional station count optimization uses a coverage-curve cutoff or sequential removal.
     0.2.1: Logistics Priority, optional coverage-preserving station reduction, and bilingual method and curve guides.
     0.2.0: New plugin name, compact dialog, Brazilian Portuguese interface and reports, and QGIS 4 compatibility.
     0.1.9: Import CRS by EPSG authority first, then WKT/PROJ; report import failures.

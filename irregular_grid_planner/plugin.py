@@ -24,7 +24,7 @@ class PlannerDialog(QDialog):
     def __init__(self, iface):
         super().__init__(iface.mainWindow())
         self.iface = iface
-        self.setWindowTitle('Irregular Grid Planner 0.2.2')
+        self.setWindowTitle('Irregular Grid Planner 0.2.3')
         self.resize(960, 650)
         outer = QVBoxLayout(self)
         scroll=QScrollArea(); scroll.setWidgetResizable(True)

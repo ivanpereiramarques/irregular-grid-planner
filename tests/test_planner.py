@@ -14,7 +14,7 @@ import numpy as np
 
 root = Path(__file__).resolve().parents[1]
 workspace = tempfile.TemporaryDirectory()
-with ZipFile(root / 'dist/irregular_grid_planner-0.2.2.zip') as archive:
+with ZipFile(root / 'dist/irregular_grid_planner-0.2.3.zip') as archive:
     assert archive.testzip() is None
     archive.extractall(workspace.name)
 sys.path.insert(0, workspace.name)
