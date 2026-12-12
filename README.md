@@ -20,11 +20,11 @@ Compare five road-based sampling plans in QGIS, inspect their coverage curves an
 
 ## Install and run locally
 
-Version 0.2.3 is marked as stable in the plugin metadata. Irregular Grid Planner is awaiting approval in the [official QGIS Plugin Repository](https://plugins.qgis.org/plugins/irregular_grid_planner/) (Plugin ID 7422). The [published GitHub release](https://github.com/ivanpereiramarques/irregular-grid-planner/releases/tag/v0.2.2) is version 0.2.2.
+Download [irregular_grid_planner-0.2.3.zip](https://github.com/ivanpereiramarques/irregular-grid-planner/releases/download/v0.2.3/irregular_grid_planner-0.2.3.zip) from the [stable release](https://github.com/ivanpereiramarques/irregular-grid-planner/releases/tag/v0.2.3). Irregular Grid Planner is awaiting approval in the [official QGIS Plugin Repository](https://plugins.qgis.org/plugins/irregular_grid_planner/) (Plugin ID 7422).
 
 From a source checkout, run `python scripts/package.py` to build the ZIP in `dist/`.
 
-In QGIS 3.44 (Qt 5) or QGIS 4 (Qt 6), choose **Plugins → Manage and Install Plugins → Install from ZIP**, select `dist/irregular_grid_planner-0.2.3.zip` and enable **Irregular Grid Planner**. Open the plugin from the Plugins menu or toolbar. The interface, reports and offline charts use Brazilian Portuguese for the QGIS pt_BR interface language and English otherwise.
+In QGIS 3.44 (Qt 5) or QGIS 4 (Qt 6), choose **Plugins → Manage and Install Plugins → Install from ZIP**, select `irregular_grid_planner-0.2.3.zip` and enable **Irregular Grid Planner**. Open the plugin from the Plugins menu or toolbar. The interface, reports and offline charts use Brazilian Portuguese for the QGIS pt_BR interface language and English otherwise.
 
 1. Select a line road network. Optionally select a polygon survey boundary and check any previous point surveys. Vector files can also be loaded from the dialog. Confirm the previous surveys when prompted.
 2. Choose the method and spacing. The default is Maximum Coverage, with a 5 km target, 5 km between new stations and 5 km from previous stations. Exclusions use straight-line horizontal distances, including distances to previous stations outside the boundary.
@@ -67,9 +67,11 @@ Each method writes planned stations (GeoPackage by default, or Shapefile), `repo
 
 Optional layers include combined stations, candidate diagnostics, before/after distance GeoTIFFs in km, uncovered polygons and the reference area. Combined output includes previous stations within the greater of the target and previous-station exclusion distances from the area. A distance raster requires at least one station for the corresponding stage. Comparison adds method subdirectories, a combined chart, a summary report and `comparison.csv`. Initially only the sequential group is visible. Within a visible group the planned stations and optional after-distance map are shown.
 
-## Citing version 0.2.2
+## Citation
 
-Marques, I. P. (2026). *Irregular Grid Planner* (Version 0.2.2) [Computer software]. Zenodo. [https://doi.org/10.5281/zenodo.25071985](https://doi.org/10.5281/zenodo.25071985)
+Marques, I. P. (2026). *Irregular Grid Planner* (Version 0.2.3) [Computer software]. Zenodo.
+
+The [project DOI](https://doi.org/10.5281/zenodo.25071984) covers all versions. For reproducible research, cite the specific version you used. The [0.2.2 archive](https://doi.org/10.5281/zenodo.25071985) remains available.
 
 ## Authorship and license
 

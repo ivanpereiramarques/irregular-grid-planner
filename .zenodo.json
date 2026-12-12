@@ -1,11 +1,16 @@
 {
   "title": "Irregular Grid Planner",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "upload_type": "software",
-  "description": "Irregular sampling network planning for QGIS. Independently developed software for planning road-constrained stations and comparing spatial coverage.",
+  "description": "Irregular Grid Planner is a QGIS plugin for designing spatial sampling networks along roads, tracks and other linear features. Originally developed for ground gravity surveys, it also supports geochemical sampling, geological fieldwork, soil sampling and environmental monitoring. Users can compare five planning methods, account for existing stations and study area boundaries, enforce minimum spacing and optimize station counts. Coverage curves and comparative statistics show how the number of stations affects spatial coverage. The plugin exports spatial layers, CSV statistics and HTML reports in English or Brazilian Portuguese. Independently developed by Ivan Pereira Marques.",
   "creators": [
     {"name": "Marques, Ivan Pereira", "orcid": "0000-0001-7817-3831"}
   ],
   "license": "GPL-3.0-only",
-  "keywords": ["QGIS", "sampling design", "road network", "spatial coverage"]
+  "keywords": [
+    "QGIS", "sampling design", "road network", "spatial coverage",
+    "environmental monitoring", "mineral exploration", "spatial optimization",
+    "survey planning", "fieldwork", "geochemistry", "geology", "geophysics",
+    "gravimetry", "gravity", "sampling"
+  ]
 }
